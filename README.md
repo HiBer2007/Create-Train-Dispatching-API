@@ -3,7 +3,7 @@
 为 Create 的铁路系统提供一套**可插拔的信号与调度契约**。
 
 - 目标版本：**Minecraft 1.21.1 / NeoForge 21.1.219**
-- 许可证：**LGPL-3.0-or-later**
+- 许可证：**OIHS 1.1**
 - Maven：`top.hibermod:create-train-dispatching-api`
 - 状态：**已通过真实 NeoForge 环境构建**（Gradle 8.8 / JDK 21，见 §构建）
 
@@ -234,6 +234,11 @@ pwsh -File tools/verify-offline.ps1
 
 ## 许可
 
-GNU Lesser General Public License v3.0 or later。完整文本见 [LICENSE](LICENSE)。
+本项目采用 **OH IT'S HiBer'S SHIT 私有许可证（OIHS）版本 1.1**。OIHS 是私有、源码可用的许可证，不是开源许可证，不向公众授予使用许可。
 
-你可以把本 API 用于闭源模组；但如果你修改了本 API 本身的代码，修改部分必须以 LGPL 发布。
+除 OIHS 1.1 明确允许的情形外，任何使用均须取得单独的书面 OIHS-UAL；商业使用须取得明确允许商业使用的 UAL。官方发布的二进制发行文件可无需 UAL 用于非商业用途。贡献受 OIHS-CLA 管辖（参见 https://github.com/HiBer2007/OIHS）。
+
+- 英文正式文本：[LICENSE](LICENSE)
+- 中文译本：[LICENSE.CN](LICENSE.CN)
+
+SPDX-License-Identifier: LicenseRef-OIHS-1.1
